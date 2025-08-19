@@ -1,0 +1,11 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: academy_postgres
+    environment:
+      POSTGRES_USER: academy
+      POSTGRES_PASSWORD: academy
+      POSTGRES_DB: academy
+    ports: ["1111:5432"]
+    volumes:
+      - pgdata:/var/lib/postgresql/data
